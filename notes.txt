@@ -1,0 +1,7 @@
+code logic kept in a seprate folder, for better structure
+logic kept in "businessLogic.py"
+interface kept in "main.py"
+
+.reset_index() - the group by moves "item" so it becomes an index so wso then we are ploting, 
+                "x =df['item'] doesnt work because it isnt in the dataframe,
+                "reset_index()" fixes this issue by moving item back into the dataframe
